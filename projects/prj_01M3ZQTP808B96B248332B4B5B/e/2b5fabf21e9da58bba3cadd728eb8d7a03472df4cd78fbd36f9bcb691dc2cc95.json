@@ -1,0 +1,44 @@
+{
+  "format": 1,
+  "projectId": "prj_01M3ZQTP808B96B248332B4B5B",
+  "projectName": "全类型测试项目",
+  "version": "v2026.12.08-1",
+  "buildId": "bld_01M9B8Y80GF1241097CC6F6C7A",
+  "manifest": "m/manifest.json",
+  "dbs": [
+    {
+      "id": "db_01M3ZV8HW007761C0CD4ECEFDB",
+      "name": "全类型测试库",
+      "views": [
+        {
+          "id": "default",
+          "name": "默认视图",
+          "count": 6,
+          "blocks": [
+            "c49a5e86dd23db05832c3fadae02e9dff9c2a19232f22c10806ba4606c6757a0"
+          ]
+        },
+        {
+          "id": "vw_01M417WS001DD416013BF81BC6",
+          "name": "上架中",
+          "count": 4,
+          "blocks": [
+            "3fdf69d3e51ed65dcd34a130c6c41b61db51843cd5e110df57e4d2661cfcc866"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "db_01M41BAMM0A97176996F4A6393",
+      "name": "分类字典",
+      "views": []
+    }
+  ],
+  "index": {
+    "buckets": 108,
+    "total": 256
+  },
+  "publicKeyFingerprint": "e98451af06c93a8201ed082470c14d9e",
+  "signature": "c40dc07113f7babeb60d7913b9e532a58163e3f3dd5e8f200797bcecda479ec590111defb00d9a0dd43813d9c7a063098286804729866747e00e510cb25a4c0c",
+  "publicKey": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEA2qxw3g7t3YL3dKi1ehxs9ronkHICVOtJKKvKUe1WWzI=\n-----END PUBLIC KEY-----\n"
+}

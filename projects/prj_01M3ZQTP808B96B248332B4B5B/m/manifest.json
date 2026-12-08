@@ -1,0 +1,129 @@
+{
+  "format": 1,
+  "projectId": "prj_01M3ZQTP808B96B248332B4B5B",
+  "projectName": "全类型测试项目",
+  "version": "v2026.12.08-1",
+  "buildId": "bld_01M9B8Y80GF1241097CC6F6C7A",
+  "builtAt": "2026-12-08T16:49:10.347Z",
+  "algorithm": "AES-256-GCM",
+  "chunkSize": 50,
+  "dbs": [
+    {
+      "id": "db_01M3ZV8HW007761C0CD4ECEFDB",
+      "name": "全类型测试库",
+      "fields": [
+        {
+          "name": "标题",
+          "type": "text",
+          "weight": 3
+        },
+        {
+          "name": "详情长文",
+          "type": "text",
+          "weight": 1
+        },
+        {
+          "name": "数量",
+          "type": "number",
+          "weight": 0
+        },
+        {
+          "name": "评分",
+          "type": "number",
+          "weight": 0
+        },
+        {
+          "name": "是否上架",
+          "type": "bool",
+          "weight": 0
+        },
+        {
+          "name": "发布日期",
+          "type": "datetime",
+          "weight": 0
+        },
+        {
+          "name": "状态",
+          "type": "enum",
+          "weight": 0
+        },
+        {
+          "name": "标签",
+          "type": "multi",
+          "weight": 0
+        },
+        {
+          "name": "扩展参数",
+          "type": "json",
+          "weight": 0
+        },
+        {
+          "name": "所属分类",
+          "type": "ref",
+          "weight": 0
+        },
+        {
+          "name": "指定分类",
+          "type": "ref",
+          "weight": 0
+        }
+      ],
+      "views": [
+        {
+          "id": "default",
+          "name": "默认视图",
+          "count": 6,
+          "blocks": [
+            "c49a5e86dd23db05832c3fadae02e9dff9c2a19232f22c10806ba4606c6757a0"
+          ]
+        },
+        {
+          "id": "vw_01M417WS001DD416013BF81BC6",
+          "name": "上架中",
+          "count": 4,
+          "blocks": [
+            "3fdf69d3e51ed65dcd34a130c6c41b61db51843cd5e110df57e4d2661cfcc866"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "db_01M41BAMM0A97176996F4A6393",
+      "name": "分类字典",
+      "fields": [
+        {
+          "name": "分类编码",
+          "type": "text",
+          "weight": 0
+        },
+        {
+          "name": "分类名",
+          "type": "text",
+          "weight": 3
+        },
+        {
+          "name": "分类说明",
+          "type": "text",
+          "weight": 0
+        }
+      ],
+      "views": []
+    }
+  ],
+  "recordIndex": {
+    "01M8QJFC5020B3C163D16BC8D8": "f316b66b347c192728533a6e2249217c6770687a1325c9f196343038697c5838",
+    "01M7V8G9A00917FA19C7863593": "655f0e33cf4791adecce22fe6e7f3edb0a64803071c1a44ea1b2be4b94cda95a",
+    "01M7ECXGF0224E67514E73A127": "d3eb13d954f4612078ee8968e964a38a76f7d70ea9ac7e8bb05239c989f8e063",
+    "01M6025CM02E37563F4601F48C": "0bb9d809c74a7141cb48d0198856ea7c017c72200d269c1de6a63bde96ee32e4",
+    "01M5BFCES0AB3426805459C0AF": "fd212d6384f4a4a15a6f87470cf990b8289446a1c5feb823e10ed16327f0e6a7",
+    "01M99N8FY096AEEE1B73AA01A0": "f35a11d1d2b81bbc4f3609efcfaa73a12b5d923dbaaf87e1bae4e9e7ea787e8a"
+  },
+  "blocks": {
+    "c49a5e86dd23db05832c3fadae02e9dff9c2a19232f22c10806ba4606c6757a0": "d/c4/c49a5e86dd23db05832c3fadae02e9dff9c2a19232f22c10806ba4606c6757a0.sdb",
+    "3fdf69d3e51ed65dcd34a130c6c41b61db51843cd5e110df57e4d2661cfcc866": "d/3f/3fdf69d3e51ed65dcd34a130c6c41b61db51843cd5e110df57e4d2661cfcc866.sdb"
+  },
+  "index": {
+    "buckets": 108,
+    "total": 256
+  }
+}
